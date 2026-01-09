@@ -1,0 +1,9 @@
+<?php 
+$img=imagecreate(500,500); 
+$bgcolor=imagecolorallocate($img,150,250,230); 
+$fontcolor=imagecolorallocate($img,240,128,128); 
+imagestring($img,2,50,50,"Rutuja",$fontcolor); 
+header("Content-Type:image/png"); 
+imagepng($img); 
+imagedestroy($img);
+?>

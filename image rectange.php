@@ -1,0 +1,9 @@
+<?php 
+$img=imagecreate(500,500); 
+$bgcolor=imagecolorallocate($img,255,255,255); 
+$fore=imagecolorallocate($img,0,0,0);
+imagefilledrectangle($img,50,150,150,150,$fore);
+header("Content-Type:image/png"); 
+imagepng($img); 
+imagedestroy($img);
+?>
